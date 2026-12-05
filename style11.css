@@ -1,0 +1,15 @@
+/* External CSS */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 20px;
+    padding: 15px;
+}
+
+.external {
+    color: purple;
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+}

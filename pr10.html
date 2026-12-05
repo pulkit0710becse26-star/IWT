@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible College Student Portal</title>
+</head>
+<body>
+
+    <a href="#maincontent">Skip to Main Content</a>
+   
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Your Academic Information at One Place</p>
+        <hr>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a> |
+        <a href="#profile">Student Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#announcements">Announcements</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <main id="maincontent">
+
+        <section id="home">
+            <h2>Welcome to the Student Portal</h2>
+
+            <p>
+                Access your academic information, explore your courses
+                and stay updated with the latest college announcements.
+            </p>
+
+            <img src="collegelogo.jpg"
+                 alt="Chitkara University college logo"
+                 width="150"
+                 height="125">
+
+            <h3>Quick Actions</h3>
+
+            <button type="button">View Attendance</button>
+            <button type="button">Check Results</button>
+            <button type="button">View Courses</button>
+
+        </section>
+
+        <hr>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <table cellpadding="8">
+                    <caption>Student Personal Information</caption>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">Student Name</th>
+                            <td>Pulkit</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Student ID</th>
+                            <td>2610990710</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Course</th>
+                            <td>B.Tech CSE</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Semester</th>
+                            <td>1st Semester</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">University</th>
+                            <td>Chitkara University</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </fieldset>
+
+        </section>
+
+        <hr>
+
+        <section id="courses">
+            <h2>Academic Information</h2>
+
+            <table border="1" cellpadding="8">
+                <caption>Student Course Details</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Subject</th>
+                        <th scope="col">Course Code</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Fundamental of Computer Science</td>
+                        <td>FCS</td>
+                    </tr>
+                    <tr>
+                        <td>Introduction to Web Technologies</td>
+                        <td>IWT</td>
+                    </tr>
+                    <tr>
+                        <td>Structured Programming Concepts</td>
+                        <td>SPC</td>
+                    </tr>
+                    <tr>
+                        <td>Linear Algebra and Calculus</td>
+                        <td>LAC</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <hr>
+
+        <section id="announcements">
+            <h2>Latest Announcements</h2>
+
+            <article>
+                <h3>Examination Update</h3>
+                <p>Examination schedules will be announced soon.</p>
+                <p><strong>Category:</strong> Academics</p>
+            </article>
+
+            <article>
+                <h3>Technical Events</h3>
+                <p>Students can participate in upcoming technical activities.</p>
+                <p><strong>Category:</strong> Events</p>
+            </article>
+
+            <article>
+                <h3>Important Notice</h3>
+                <p>Students should regularly check college announcements.</p>
+                <p><strong>Category:</strong> General</p>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+
+            <p>
+                Share your suggestions to help improve the student portal.
+            </p>
+
+            <form>
+
+                <fieldset>
+                    <legend>Feedback Details</legend>
+
+                    <label for="name">Student Name:</label>
+                    <input type="text" id="name" name="name">
+                    <br><br>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email">
+                    <br><br>
+
+                    <label for="category">Feedback Category:</label>
+                    <select id="category" name="category">
+                        <option value="">Select Category</option>
+                        <option value="Academics">Academics</option>
+                        <option value="Facilities">Facilities</option>
+                        <option value="Portal">Student Portal</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <br><br>
+
+                    <p>How would you rate the portal?</p>
+
+                    <input type="radio" id="excellent"
+                           name="rating" value="Excellent">
+                    <label for="excellent">Excellent</label>
+
+                    <input type="radio" id="good"
+                           name="rating" value="Good">
+                    <label for="good">Good</label>
+
+                    <input type="radio" id="average"
+                           name="rating" value="Average">
+                    <label for="average">Average</label>
+
+                    <br><br>
+
+                    <label for="message">Your Suggestions:</label>
+                    <br>
+
+                    <textarea id="message" name="message"
+                              rows="4" cols="40"
+                              aria-describedby="helptext"></textarea>
+
+                    <p id="helptext">
+                        Enter your suggestions about the student portal.
+                    </p>
+
+                    <button type="submit">Submit Feedback</button>
+                    <button type="reset">Clear Form</button>
+
+                </fieldset>
+
+            </form>
+
+            <h3>Feedback Message</h3>
+            <p>Thank you for visiting the student portal!</p>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Chitkara University</p>
+        <p>Introduction to Web Technologies (26CSE0106)</p>
+        <p>Experiment No. 10: Web Accessibility</p>
+    </footer>
+
+</body>
+</html>

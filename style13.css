@@ -1,0 +1,99 @@
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    margin: 0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #24527a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Main Section */
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 30px auto;
+}
+
+h2 {
+    color: #24527a;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Product Container */
+.product-container {
+    text-align: center;
+}
+
+/* Product Card */
+.product {
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    width: 40%;
+    min-height: 250px;
+    margin: 15px;
+    padding: 20px;
+    border: 1px solid #cbd5e1;
+    text-align: center;
+}
+
+/* Product Heading */
+.product h3 {
+    color: #24527a;
+    margin-bottom: 15px;
+}
+
+/* Product Description */
+.product p {
+    line-height: 1.5;
+}
+
+/* Price */
+.price {
+    color: #d35400;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Button */
+button {
+    background-color: #24527a;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #163b5c;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .product {
+        width: 90%;
+        margin: 12px auto;
+    }
+}
+
+/* Footer */
+footer {
+    background-color: #24527a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}

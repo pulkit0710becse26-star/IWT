@@ -1,0 +1,81 @@
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    margin: 0;
+    color: #333;
+}
+
+header {
+    background-color: #24527a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #24527a;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 6px;
+}
+
+/* Class Selector */
+.highlight {
+    color: #d35400;
+    font-weight: bold;
+}
+
+/* ID Selector */
+#student-name {
+    color: #24527a;
+    font-size: 22px;
+    background-color: #eaf2f8;
+    padding: 8px;
+}
+
+/* Attribute Selector */
+a[target="_blank"] {
+    color: #1565a8;
+    text-decoration: none;
+}
+
+/* Combined Selector */
+p.highlight {
+    background-color: #fff1e6;
+    padding: 8px;
+}
+
+/* Descendant Selector */
+section h2 {
+    margin-top: 0;
+}
+
+/* Inheritance */
+.profile {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+    padding-top: 10px;
+}
+
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 15px;
+    width: 85%;
+    max-width: 850px;
+    border: 1px solid #ddd;
+}
+
+footer {
+    background-color: #24527a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}

@@ -1,0 +1,145 @@
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    margin: 0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #24527a;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+/* Navigation */
+nav {
+    background-color: #365f82;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 4px;
+}
+
+/* Pseudo-class: Hover */
+nav a:hover {
+    background-color: #183b5c;
+}
+
+/* Pseudo-class: Focus */
+nav a:focus {
+    background-color: #183b5c;
+    outline: 2px solid white;
+}
+
+/* Main Section */
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 30px auto;
+}
+
+/* Section Headings */
+section h2 {
+    color: #24527a;
+    margin-bottom: 20px;
+}
+
+/* Pseudo-element: After */
+section h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background-color: #d97745;
+    margin-top: 8px;
+}
+
+/* Notice and Event Cards */
+.notice,
+.event {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+/* Pseudo-element: Before */
+.notice:first-of-type::before {
+    content: "LATEST";
+    display: inline-block;
+    background-color: #d97745;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 9px;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+/* Card Headings */
+.notice h3,
+.event h3 {
+    color: #365f82;
+    margin-top: 0;
+}
+
+/* Card Paragraphs */
+.notice p,
+.event p {
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Contact Link */
+.contact-link {
+    display: inline-block;
+    background-color: #24527a;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    margin-top: 8px;
+}
+
+/* Pseudo-class: Hover */
+.contact-link:hover {
+    background-color: #183b5c;
+}
+
+/* Pseudo-class: Focus */
+.contact-link:focus {
+    outline: 2px solid #d97745;
+    outline-offset: 3px;
+}
+
+/* Footer */
+footer {
+    background-color: #24527a;
+    color: white;
+    text-align: center;
+    padding: 14px;
+}

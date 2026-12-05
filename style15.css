@@ -1,0 +1,152 @@
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    margin: 0;
+    color: #333;
+}
+
+/* Header */
+header {
+    min-height: 10vh;
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #365675;
+    text-align: center;
+    padding: 0.8rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+}
+
+nav a:hover {
+    background-color: #243b55;
+    border-radius: 4px;
+}
+
+/* Main Layout */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 2rem auto;
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+/* News Section */
+.news-section {
+    flex: 2;
+}
+
+.news-section h2,
+aside h2 {
+    color: #243b55;
+    margin-top: 0;
+}
+
+/* News Cards */
+.news-card {
+    background-color: white;
+    padding: 1.4rem;
+    margin-bottom: 1.3rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.news-card h3 {
+    color: #365675;
+    margin-top: 0;
+}
+
+.news-card p {
+    line-height: 1.6;
+}
+
+/* Category */
+.category {
+    color: #c05a28;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Sidebar */
+aside {
+    flex: 1;
+    background-color: #e4ebf2;
+    padding: 1.2rem;
+    border-radius: 6px;
+}
+
+aside ul {
+    padding-left: 1.2rem;
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Tablet Screen */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+
+    .news-section,
+    aside {
+        width: 100%;
+    }
+}
+
+/* Mobile Screen */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    nav a {
+        display: block;
+        padding: 0.7rem;
+    }
+
+    main {
+        width: 94%;
+        margin: 1.2rem auto;
+    }
+
+    .news-card,
+    aside {
+        padding: 1rem;
+    }
+}
