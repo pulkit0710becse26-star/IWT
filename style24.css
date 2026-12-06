@@ -1,0 +1,144 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F1EB;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #76513B, #A66B45);
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 18px;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    background-color: #76513B;
+    border-radius: 5px;
+    color: white;
+}
+
+.section-title {
+    color: #76513B;
+    border-bottom: 2px solid #A66B45;
+    padding-bottom: 8px;
+    margin-bottom: 22px;
+}
+
+section {
+    padding: 18px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.card {
+    border: 1px solid #E5D6CA;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: #A66B45;
+}
+
+table th {
+    background-color: #76513B !important;
+    color: white !important;
+}
+
+form {
+    background-color: white;
+    padding: 22px;
+    border-radius: 8px;
+    border: 1px solid #E5D6CA;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #A66B45;
+    box-shadow: 0 0 0 0.2rem rgba(166, 107, 69, 0.2);
+}
+
+.btn-dark {
+    background-color: #76513B;
+    border-color: #76513B;
+}
+
+.btn-dark:hover {
+    background-color: #A66B45;
+    border-color: #A66B45;
+}
+
+.btn:focus {
+    outline: 2px solid #A66B45;
+    outline-offset: 3px;
+}
+
+video {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: 500px;
+    object-fit: contain;
+    margin: 15px auto;
+}
+
+footer {
+    background-color: #76513B;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 6px 9px;
+    }
+    
+    video {
+        height: 250px;
+    }
+}
